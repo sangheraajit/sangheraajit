@@ -2,1486 +2,839 @@
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-
-    <title>Ajit Singh Sanghera</title>
-    <meta content="" name="description" />
-    <meta content="" name="keywords" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ajit Sanghera — Software Architect &amp; Technology Leader</title>
+    <meta
+      name="description"
+      content="Ajit Sanghera — PMP Certified Software Architect, Technology Leader, Full-Stack Manager & DevOps/CI/CD Expert with 25 years of experience delivering scalable enterprise systems."
+    />
+    <meta
+      name="keywords"
+      content="Ajit Sanghera, Software Architect, Technology Leader, Full-Stack Manager, DevOps, CI/CD, PMP, AWS, Azure, .NET Core, React, Angular"
+    />
 
     <!-- Favicons -->
     <link href="assets/img/favicon.ico" rel="icon" />
-    <link href="assets/img/hero-bg.png" rel="apple-touch-icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
 
-    <!-- Google Fonts -->
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Vendor CSS Files -->
-    <link
-      href="assets/vendor/bootstrap/css/bootstrap.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet" />
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet" />
-    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet" />
-    <link
-      href="assets/vendor/owl.carousel/assets/owl.carousel.min.css"
-      rel="stylesheet"
-    />
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
+    <!-- Modern Styles -->
+    <link href="assets/css/modern.css?v=5" rel="stylesheet" />
 
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet" />
-
-    <!-- =======================================================
-  * Template Name: iPortfolio - v1.5.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-
-  <!-- Global site tag (gtag.js) - Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-3L2VVRZF5N"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-
-  gtag('config', 'G-3L2VVRZF5N');
-</script>
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3L2VVRZF5N"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-3L2VVRZF5N");
+    </script>
   </head>
 
   <body>
-    <!-- ======= Mobile nav toggle button ======= -->
-    <button type="button" class="mobile-nav-toggle d-xl-none">
-      <i class="icofont-navigation-menu"></i>
-    </button>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- ======= Header ======= -->
-    <header id="header">
-      <div class="d-flex flex-column">
-        <div class="profile">
-          <img
-            src="assets/img/profile-img.jpg"
-            alt=""
-            class="img-fluid rounded-circle"
-          />
-          <h1 class="text-light"><a href="index.html">Ajit Singh Sanghera</a></h1>
-          <div class="social-links mt-3 text-center">
-            <a href="https://github.com/sanghreaajit" class="twitter"
-              ><i class="bx bxl-github"></i
-            ></a>
-            <a href="https://www.facebook.com/sangheraajit" class="facebook"
-              ><i class="bx bxl-facebook"></i
-            ></a>
-            <a href="https://www.instagram.com/ajit.sanghera/" class="instagram"
-              ><i class="bx bxl-instagram"></i
-            ></a>
-            <a href="mailto:sangheraajit@gmail.com" class="google-plus"
-              ><i class="bx bx-envelope"></i
-            ></a>
-            <a href="https://www.linkedin.com/in/sangheraajit/" class="linkedin"
-              ><i class="bx bxl-linkedin"></i
-            ></a>
+    <!-- ======= Navigation ======= -->
+    <header class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#hero" class="brand" aria-label="Ajit Sanghera Home">
+          <span class="brand-mark">AS</span>
+          <span>
+            Ajit Sanghera
+            <span class="brand-sub">Software Architect · PMP</span>
+          </span>
+        </a>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#about">Profile</a></li>
+          <li><a href="#architecture">Architecture</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-actions">
+          <button
+            class="icon-btn"
+            id="theme-toggle"
+            type="button"
+            aria-label="Toggle light and dark theme"
+            title="Toggle theme"
+          ></button>
+          <div class="resume-menu-wrap" id="resume-menu-wrap">
+            <button
+              class="btn btn-primary btn-sm"
+              id="resume-menu-toggle"
+              type="button"
+              aria-haspopup="true"
+              aria-expanded="false"
+              title="Download Resume Options"
+            >
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              Download Resume ▾
+            </button>
+            <div class="resume-dropdown" role="menu">
+              <button class="resume-option" type="button" data-print role="menuitem">
+                <span class="resume-option-title">✨ Modern Generated Resume</span>
+                <span class="resume-option-sub">Print / Save as clean PDF (25 Yrs)</span>
+              </button>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-One-Page-Resume.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">📄 One-Pager Resume (PDF)</span>
+                <span class="resume-option-sub">Modern 1-page executive resume</span>
+              </a>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-Architect-CV.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">🏛️ Architect / Leader CV (PDF)</span>
+                <span class="resume-option-sub">Modern 2-page visual CV</span>
+              </a>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-Detailed-Resume.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">📑 Detailed Resume (PDF)</span>
+                <span class="resume-option-sub">Clean single-column detailed CV</span>
+              </a>
+            </div>
           </div>
+          <button
+            class="icon-btn mobile-toggle"
+            id="mobile-toggle"
+            type="button"
+            aria-label="Open navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
         </div>
-
-        <nav class="nav-menu">
-          <ul>
-            <li class="active">
-              <a href="index.html"
-                ><i class="bx bx-home"></i> <span>Home</span></a
-              >
-            </li>
-            <li>
-              <a href="#about"><i class="bx bx-user"></i> <span>About</span></a>
-            </li>
-            <li>
-              <a href="#resume"
-                ><i class="bx bx-file-blank"></i> <span>Resume</span></a
-              >
-            </li>
-            <li>
-              <a href="#portfolio"
-                ><i class="bx bx-book-content"></i> Portfolio</a
-              >
-            </li>
-            <li>
-              <a href="#services"><i class="bx bx-server"></i> What I do</a>
-            </li>
-            <li>
-              <a href="#contact"><i class="bx bx-envelope"></i> Contact</a>
-            </li>
-           <!--  <li>
-              <a href="./Fr/index.html"
-                ><i class="bx bx-world"></i> Lire En Français</a
-              >
-            </li> -->
-          </ul>
-        </nav>
-        <!-- .nav-menu -->
-        <button type="button" class="mobile-nav-toggle d-xl-none">
-          <i class="icofont-navigation-menu"></i>
-        </button>
       </div>
     </header>
-    <!-- End Header -->
 
     <!-- ======= Hero Section ======= -->
-    <section
-      id="hero"
-      class="d-flex flex-column justify-content-center align-items-center"
-    >
-      <div class="hero-container" data-aos="fade-in">
-        <h1>Ajit Singh Sanghera</h1>
-        <p>
-          I'm
-          <span
-            class="typed"
-            data-typed-items="Software Architect,Technology Leader,Project Manager,FullStack Developer"
-          ></span>
-        </p>
+    <section id="hero" class="hero">
+      <canvas id="hero-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="status-pill">
+            <span class="pulse-dot"></span>
+            Senior-Level Assignments · Full-Stack Manager @ Pratt &amp; Whitney
+          </div>
+
+          <h1 class="hero-title">
+            Ajit <span class="gradient-text">Sanghera</span>
+          </h1>
+
+          <div class="hero-role" aria-live="polite">
+            <span class="typed-word" id="typed-word">Software Architect</span><span class="typed-cursor"></span>
+          </div>
+
+          <p class="hero-summary">
+            A results-driven IT leader with <strong>25 years of experience</strong> steering
+            System Architecture, API Integration, Software Development, Project Management,
+            and DevOps across enterprise environments. Proven track record in designing
+            resilient microservices, automating CI/CD pipelines, and driving cloud optimizations
+            that cut operational costs, maximize platform uptime, and accelerate sprint velocity.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">
+              Explore Major Projects
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <a
+              href="https://www.linkedin.com/in/sangheraajit/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              LinkedIn ↗
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <a href="tel:+919821682603">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+              </svg>
+              +91 9821682603
+            </a>
+            <a href="mailto:sangheraajit@gmail.com">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              sangheraajit@gmail.com
+            </a>
+            <span>
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Thane / Bengaluru, India
+            </span>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="floating-chip chip-1">
+            <div>
+              <div class="chip-val">99.95%</div>
+              <div class="chip-lbl">Platform Uptime</div>
+            </div>
+          </div>
+
+          <div class="portrait-card">
+            <div class="portrait-frame">
+              <img
+                src="assets/img/portrait-web.jpg?v=2"
+                alt="Portrait of Ajit Sanghera"
+                loading="eager"
+              />
+            </div>
+            <div class="portrait-footer">
+              <div>
+                <div class="portrait-name">Ajit Sanghera</div>
+                <div class="portrait-sub">System Architecture · DevOps · AI-Ready Scale</div>
+              </div>
+              <span class="pmp-badge">PMP Certified</span>
+            </div>
+          </div>
+
+          <div class="floating-chip chip-2">
+            <div>
+              <div class="chip-val">500+</div>
+              <div class="chip-lbl">APIs Integrated</div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
-    <!-- End Hero -->
 
-    <main id="main">
-      <!-- ======= About Section ======= -->
-      <section id="about" class="about">
-        <div class="container">
-          <div class="section-title">
-            <h2>About</h2>
-            <p>
-			
-              Experienced Software Development/Project Management/Software architecture 19+ years in Conception of software systems. 
-			  Equipped with a diverse and promising skill-set and proficient in various
-              platforms, languages. Experienced with the
-              latest cutting-edge development tools and procedures. Able to
-              effectively self-manage during independent projects, as well as
-              collaborate as part of a productive team.
-            </p>
+    <!-- ======= Impact Metrics Strip ======= -->
+    <div class="metrics-strip">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-card" data-reveal>
+            <div class="metric-value gradient-text" data-count="25" data-suffix="+">25+</div>
+            <div class="metric-label">Years in Enterprise IT &amp; Architecture</div>
+          </div>
+          <div class="metric-card" data-reveal>
+            <div class="metric-value gradient-text" data-count="500" data-suffix="+">500+</div>
+            <div class="metric-label">Third-Party Tools &amp; APIs Integrated</div>
+          </div>
+          <div class="metric-card" data-reveal>
+            <div class="metric-value gradient-text" data-count="50000" data-suffix="+">50,000+</div>
+            <div class="metric-label">Concurrent Users at 99.95% Uptime</div>
+          </div>
+          <div class="metric-card" data-reveal>
+            <div class="metric-value gradient-text" data-count="40" data-suffix="%">40%</div>
+            <div class="metric-label">Faster Release Velocity via CI/CD</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ======= Profile Summary & Leadership Pillars ======= -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Profile Summary</span>
+          <h2 class="section-title">Bridging Executive Strategy &amp; Hands-On Architecture</h2>
+          <p class="section-desc">
+            From modernizing legacy ERPs to architecting high-traffic cloud platforms, I align
+            engineering rigor with measurable business outcomes—uptime, velocity, and cost efficiency.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="glass-card" data-reveal>
+            <h3 style="font-size:1.25rem;">Core Highlights</h3>
+            <ul class="summary-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span><strong>PMP Certified</strong> leader experienced in System Architecture, API Integration, Software Development, Project Management, CI/CD, and DevOps automation.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Proven delivery of <strong>scalable, high-availability architectures</strong> across AWS, Azure, and Google Cloud.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Hands-on with event-driven &amp; streaming ecosystems including <strong>Jenkins, Kafka, and RabbitMQ</strong>.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Proficient across <strong>.NET Core, C#, Python, Angular, React, React-Native, PowerBuilder, Delphi, and VB6</strong> with PostgreSQL, MySQL, MSSQL, MongoDB, and DB2.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Integrated <strong>500+ third-party tools</strong> using APIs and middleware—spanning Twilio, SendGrid, Power Apps, Eureka, WhatsApp, and major payment gateways.</span>
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                <span>Leading and mentoring cross-functional engineering teams using <strong>Agile (Scrum, Kanban)</strong> with Jira and Asana.</span>
+              </li>
+            </ul>
           </div>
 
-          <div class="row">
-            <div class="col-lg-4" data-aos="fade-right">
-              <img src="assets/img/profile-img.jpg" class="img-fluid" alt="" />
+          <div class="pillars-grid" data-reveal>
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <h4>Resilient Systems</h4>
+              <p>Designing fault-tolerant microservices and data pipelines built for 99.95% uptime at enterprise scale.</p>
             </div>
-            <div class="col-lg-8 pt-4 pt-lg-0 content" data-aos="fade-left">
-              <h3>Software Architect,Technology Leader,Project Manager &amp; FullStack Developer .</h3>
-              <p class="font-italic">                
-                Integrate with different teams and different personalities.
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+              </div>
+              <h4>Cloud Cost Governance</h4>
+              <p>Consistently slashing AWS and Azure infrastructure spend by 27–30% without sacrificing performance.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <h4>CI/CD &amp; DevSecOps</h4>
+              <p>Automating secure release pipelines across Jenkins, GitHub Actions, GitLab CI, and Azure DevOps.</p>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <h4>High-Velocity Teams</h4>
+              <p>Mentoring 15+ member cross-functional squads to lift sprint velocity by 24% and reduce bugs by 43%.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Reference Architecture Blueprint (Added Value Section) ======= -->
+    <section id="architecture" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Architecture Blueprint</span>
+          <h2 class="section-title">How I Architect Modern Enterprise Platforms</h2>
+          <p class="section-desc">
+            A repeatable end-to-end blueprint uniting responsive web/mobile clients, API middleware,
+            event streaming, polyglot storage, and secure cloud automation.
+          </p>
+        </div>
+
+        <div class="arch-card" data-reveal>
+          <div class="arch-header">
+            <div>
+              <h3 style="font-size:1.15rem;">Reference Cloud-Native Stack</h3>
+              <p style="font-size:0.86rem;color:var(--text-muted);">
+                Engineered for high availability, observability, and rapid horizontal scaling
               </p>
-              <div class="row">
-                <div class="col-lg-6">
-                  <ul>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Birthday:</strong> April 1978
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Website:</strong> https://sangheraajit.github.io/sangheraajit/
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Phone:</strong> +91 9821682603
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>City:</strong> Mumbai, Maharastra, India
-                    </li>
-                  </ul>
-                </div>
-                <div class="col-lg-6">
-                  <ul>
-                    
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Degree:</strong> Engineer
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Email:</strong> sangheraajit@gmail.com
-                    </li>
-                    <li>
-                      <i class="icofont-rounded-right"></i>
-                      <strong>Freelance:</strong> Available
-                    </li>
-                  </ul>
-                </div>
+            </div>
+            <span class="pmp-badge">99.95% SLA Target</span>
+          </div>
+
+          <div class="arch-flow">
+            <div class="arch-layer">
+              <div class="arch-step">Layer 01</div>
+              <h4>Client &amp; Edge</h4>
+              <div class="arch-tags">
+                <span class="mini-tag">React</span>
+                <span class="mini-tag">Angular</span>
+                <span class="mini-tag">React-Native</span>
+                <span class="mini-tag">Ionic</span>
+                <span class="mini-tag">Tizen OS</span>
               </div>
-              <p>
-                With more than four internships within five years of study, I
-                had the chance to collect many practical experiences and soft
-                skills and pushed me to learn different technologies and tools
-                of each company.
-              </p>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-step">Layer 02</div>
+              <h4>API &amp; Middleware</h4>
+              <div class="arch-tags">
+                <span class="mini-tag">.NET Core API</span>
+                <span class="mini-tag">Python</span>
+                <span class="mini-tag">Spring Boot</span>
+                <span class="mini-tag">Eureka</span>
+                <span class="mini-tag">500+ APIs</span>
+              </div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-step">Layer 03</div>
+              <h4>Events &amp; Async</h4>
+              <div class="arch-tags">
+                <span class="mini-tag">Kafka</span>
+                <span class="mini-tag">RabbitMQ</span>
+                <span class="mini-tag">Twilio</span>
+                <span class="mini-tag">SendGrid</span>
+                <span class="mini-tag">WhatsApp</span>
+              </div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-step">Layer 04</div>
+              <h4>Polyglot Data</h4>
+              <div class="arch-tags">
+                <span class="mini-tag">PostgreSQL</span>
+                <span class="mini-tag">MongoDB</span>
+                <span class="mini-tag">MS SQL</span>
+                <span class="mini-tag">MySQL</span>
+                <span class="mini-tag">DB2</span>
+              </div>
+            </div>
+            <div class="arch-layer">
+              <div class="arch-step">Layer 05</div>
+              <h4>Cloud &amp; DevSecOps</h4>
+              <div class="arch-tags">
+                <span class="mini-tag">AWS</span>
+                <span class="mini-tag">Azure</span>
+                <span class="mini-tag">GCP</span>
+                <span class="mini-tag">Jenkins</span>
+                <span class="mini-tag">GitHub Actions</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="arch-pulse-bar" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Organizational Experience ======= -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Career Timeline</span>
+          <h2 class="section-title">Organizational Experience</h2>
+          <p class="section-desc">
+            Over two decades of progressive leadership delivering mission-critical software across
+            aerospace, SaaS, healthcare, e-commerce, and enterprise ERP domains.
+          </p>
+        </div>
+
+        <div class="timeline">
+          <!-- Pratt & Whitney -->
+          <article class="timeline-item current" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-company">Pratt &amp; Whitney, Bengaluru</h3>
+                <div class="timeline-role">Full-Stack Manager | Solution Architecture</div>
+              </div>
+              <span class="timeline-date">June 2025 – Present</span>
+            </div>
+            <ul class="timeline-points">
+              <li>
+                <strong>Technical Leadership:</strong> Architected high-traffic web applications (React/Python),
+                integrating random matrix math models into backend APIs while optimizing AWS infrastructure
+                to slash cloud costs by <strong>27%</strong> and production bugs by <strong>43%</strong>.
+              </li>
+              <li>
+                <strong>People &amp; Delivery:</strong> Managed and mentored a <strong>9-member</strong>
+                cross-functional engineering team, scaling capabilities by onboarding 3 new hires and
+                leveraging Agile/Scrum to boost overall sprint velocity by <strong>24%</strong>.
+              </li>
+              <li>
+                <strong>Business Impact:</strong> Collaborated with Product and Research teams to scale
+                full-stack data pipelines, securing <strong>99.95% platform uptime</strong> and lag-free
+                visualization rendering for over <strong>50,000 concurrent users</strong>.
+              </li>
+            </ul>
+            <div class="impact-pills">
+              <span class="impact-pill">−27% Cloud Costs</span>
+              <span class="impact-pill">−43% Production Bugs</span>
+              <span class="impact-pill">+24% Sprint Velocity</span>
+              <span class="impact-pill">99.95% Uptime</span>
+            </div>
+          </article>
+
+          <!-- eSoft Technologies -->
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-company">eSoft Technologies Ltd., Mumbai</h3>
+                <div class="timeline-role">Senior Program Manager | Solution Architecture</div>
+              </div>
+              <span class="timeline-date">Apr 2004 – June 2025</span>
+            </div>
+            <ul class="timeline-points">
+              <li>
+                <strong>CI/CD &amp; DevOps Optimization:</strong> Architected and managed enterprise
+                CI/CD pipelines across multiple projects, accelerating release velocity by
+                <strong>40%</strong> and reducing deployment errors.
+              </li>
+              <li>
+                <strong>Cross-Functional Leadership:</strong> Led cross-functional engineering and
+                operations teams of up to <strong>15+ members</strong>, enforcing DevOps practices,
+                API integration standards, and cloud governance.
+              </li>
+              <li>
+                <strong>System Architecture &amp; Cost Efficiency:</strong> Optimized legacy system
+                performance and automated deployment workflows, achieving up to <strong>30% reduction</strong>
+                in cloud server costs while enhancing high availability.
+              </li>
+            </ul>
+            <div class="impact-pills">
+              <span class="impact-pill">+40% Release Velocity</span>
+              <span class="impact-pill">15+ Team Leadership</span>
+              <span class="impact-pill">−30% Cloud Server Costs</span>
+              <span class="impact-pill">21 Years Tenure</span>
+            </div>
+          </article>
+
+          <!-- Ap-infosys Technologies -->
+          <article class="timeline-item" data-reveal>
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <div class="timeline-top">
+              <div>
+                <h3 class="timeline-company">Ap-infosys Technologies, Mumbai</h3>
+                <div class="timeline-role">Software Developer</div>
+              </div>
+              <span class="timeline-date">June 2001 – Apr 2004</span>
+            </div>
+            <ul class="timeline-points">
+              <li>
+                <strong>Full-Stack Application Development:</strong> Engineered robust enterprise
+                applications using ASP.NET, SQL Server, and JavaScript to streamline business workflows.
+              </li>
+              <li>
+                <strong>Technical Support &amp; Optimization:</strong> Delivered technical support,
+                refactored legacy database queries, and optimized backend performance for client operations.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======= Core Competencies & Integrations ======= -->
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Core Competencies</span>
+          <h2 class="section-title">Technical Depth &amp; Delivery Leadership</h2>
+          <p class="section-desc">
+            A balanced stack spanning modern cloud-native engineering, enterprise legacy modernization,
+            event-driven messaging, and Agile program governance.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+              Architecture &amp; Microservices
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">System Architecture</span>
+              <span class="skill-chip">Microservices</span>
+              <span class="skill-chip">API Integration</span>
+              <span class="skill-chip">Plugin Architecture</span>
+              <span class="skill-chip">Legacy Modernization</span>
+              <span class="skill-chip">Performance Tuning</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg>
+              Cloud, CI/CD &amp; DevSecOps
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">AWS</span>
+              <span class="skill-chip">Microsoft Azure</span>
+              <span class="skill-chip">Google Cloud</span>
+              <span class="skill-chip">Jenkins</span>
+              <span class="skill-chip">GitHub Actions</span>
+              <span class="skill-chip">GitLab CI/CD</span>
+              <span class="skill-chip">Azure DevOps</span>
+              <span class="skill-chip">DevSecOps</span>
+              <span class="skill-chip">Cloud Security</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              Languages &amp; Backend
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">C#</span>
+              <span class="skill-chip">.NET Core</span>
+              <span class="skill-chip">ASP.NET MVC / Web API</span>
+              <span class="skill-chip">Python</span>
+              <span class="skill-chip">Java Spring Boot</span>
+              <span class="skill-chip">JavaScript</span>
+              <span class="skill-chip">TypeScript</span>
+              <span class="skill-chip">PowerBuilder</span>
+              <span class="skill-chip">Delphi / VB6</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Frontend &amp; Mobile
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">Angular</span>
+              <span class="skill-chip">React</span>
+              <span class="skill-chip">React-Native</span>
+              <span class="skill-chip">Ionic Angular</span>
+              <span class="skill-chip">jQuery</span>
+              <span class="skill-chip">Tizen OS Smart TV</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              Databases &amp; Streaming
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">PostgreSQL</span>
+              <span class="skill-chip">MongoDB</span>
+              <span class="skill-chip">MS SQL Server</span>
+              <span class="skill-chip">MySQL</span>
+              <span class="skill-chip">IBM DB2</span>
+              <span class="skill-chip">Apache Kafka</span>
+              <span class="skill-chip">RabbitMQ</span>
+            </div>
+          </div>
+
+          <div class="skill-card" data-reveal>
+            <h3>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Management &amp; Governance
+            </h3>
+            <div class="chip-group">
+              <span class="skill-chip">Agile (Scrum, Kanban)</span>
+              <span class="skill-chip">Jira &amp; Asana</span>
+              <span class="skill-chip">Team Mentorship</span>
+              <span class="skill-chip">Risk &amp; Change Mgmt</span>
+              <span class="skill-chip">End-to-End SDLC</span>
+              <span class="skill-chip">Cloud Cost Optimization</span>
             </div>
           </div>
         </div>
-      </section>
-      <!-- End About Section -->
 
-      <!-- ======= Resume Section ======= -->
-      <section id="resume" class="resume">
-        <div class="container">
-          <div class="section-title">
-            <h2>Resume <a href="./Resume Ajit Sanghera.pdf"  class="btn btn-outline-primary">Download CV format 1</a>
-			<a href="./Resume_Ajit_Sanghera_NET_Developer___Architect___Technology_Leader_19+years.pdf"  class="btn btn-outline-primary">Download CV format 2</a>
-			<a href="./Ajit_Sanghera_Mumbai_20_yrs.docx.pdf"  class="btn btn-outline-primary">Download Detailed CV </a>
-			</h2>
-			
-          </div>
-
-          <div class="row">
-            <div class="col-lg-6" data-aos="fade-up">
-              <h3 class="resume-title">Sumary</h3>
-              <div class="resume-item pb-0">
-                <h4>Ajit Singh Sanghera</h4>
-                <p>
-                  <em
-                    >Innovative and deadline-driven Software Engineer with 19+
-                    years of study and experience building and testing digital
-                    products from initial concept to final deliverable.</em
-                  >
-                </p>
-                <ul>
-                  <li>Mumbai ,Maharastra</li>
-                  <li>+91 9821682603</li>
-                  <li>sangheraajit@gmail.com</li>
-                </ul>
-              </div>
-
-              <h3 class="resume-title">Education</h3>
-              <div class="resume-item">
-                <h4>12th</h4>
-                <h5>1994 - 1996</h5>
-                <p><em>Gov sr.sec school Jagroan</em></p>
-                
-              </div>
-              
+        <div class="eco-grid" style="margin-top:26px;" data-reveal>
+          <div class="eco-card">
+            <h4>Third-Party Integrations &amp; Middleware (500+ Tools)</h4>
+            <div class="logo-pills">
+              <span class="logo-pill">Twilio</span>
+              <span class="logo-pill">SendGrid</span>
+              <span class="logo-pill">Power Apps</span>
+              <span class="logo-pill">Eureka</span>
+              <span class="logo-pill">WhatsApp API</span>
+              <span class="logo-pill">REST / Webhook Middleware</span>
             </div>
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-              <h3 class="resume-title">E X P E R I E N C E</h3>
-              <div class="resume-item">
-                <h4>Sr.Project Manager</h4>
-                <h5>04/2004 - Present</h5>
-                <p><em>e.Soft Technologies Private Limited, Mumbai, Maharastra </em></p>
-                <ul>
-				<li>
-				Leading & mentoring the Project Team; planning includes project deliverables in
-line with the standards and
-resolving cross-functional issues at project level</li>
-<li>Supervising project scope & change control and escalating issues where necessary</li>
-<li>Overseeing activities involved in project progress & performance</li>
-				</li>
-                  <li>e-Commerce,Microservices Development,Mobile apps </li>
-                  <li>Restful Web services in C#</li>
-				  
-                </ul>
-              </div>
-              <div class="resume-item">
-                <h4>Software Developer</h4>
-                <h5>06/2001 - 04/2004</h5>
-                <p><em>Ap-infosys Technologies, Mumbai, Maharastra</em></p>
-               <ul>
-                  <li>ERP system,costing system</li>
-                  <li>
-                    Responsible for supervising activities including software development, client
-					Interaction</li>
-					 <li>Provided software support to the teams whenever required
-                  </li>
-                
-                </ul>
-              </div>
-             
+          </div>
+          <div class="eco-card">
+            <h4>Payment Gateways &amp; Commerce</h4>
+            <div class="logo-pills">
+              <span class="logo-pill">Stripe</span>
+              <span class="logo-pill">PayPal</span>
+              <span class="logo-pill">Razorpay</span>
+              <span class="logo-pill">Paytm</span>
+              <span class="logo-pill">Authorize.Net</span>
             </div>
           </div>
         </div>
-      </section>
-      <!-- End Resume Section -->
+      </div>
+    </section>
 
-      <!-- ======= Facts Section ======= -->
-      <section id="facts" class="facts">
-        <div class="container">
-		
-          <div class="section-title">
-            <h2>Facts</h2>
-            <p>
-              Along my journey learning what I loved to do here I've met great
-              people, worked on different projects and collected a large set of
-              courses, informations and certifications.
-            </p>
-          </div>
-
-          <div class="row no-gutters">
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch"
-              data-aos="fade-up"
-            >
-              <div class="count-box">
-                <i class="icofont-tasks-alt"></i>
-                <span data-toggle="counter-up">27</span>
-                <p><strong>Projects</strong> and Presentations</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <div class="count-box">
-                <i class="icofont-document-folder"></i>
-                <span data-toggle="counter-up">41</span>
-                <p><strong>Modules</strong> Studied at School and online</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch"
-              data-aos="fade-up"
-              data-aos-delay="200"
-            >
-              <div class="count-box">
-                <i class="icofont-computer"></i>
-                <span data-toggle="counter-up">4</span>
-                <p><strong>Github Repo</strong> version control</p>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 d-md-flex align-items-md-stretch"
-              data-aos="fade-up"
-              data-aos-delay="300"
-            >
-              <div class="count-box">
-                <i class="icofont-users-alt-5"></i>
-                <span data-toggle="counter-up">30</span>
-                <p><strong>Partners</strong> people worked with</p>
-              </div>
-            </div>
-          </div>
+    <!-- ======= Major Projects Showcase ======= -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Major Projects &amp; Achievements</span>
+          <h2 class="section-title">Selected Enterprise Solutions</h2>
+          <p class="section-desc">
+            Filter by architecture domain or click any project card to explore my role, tech stack,
+            and measurable impact.
+          </p>
         </div>
-      </section>
-      <!-- End Facts Section -->
 
-      <!-- ======= Skills Section ======= -->
-      <section id="skills" class="skills section-bg">
-        <div class="container">
-          <div class="section-title">
-            <h2>Skills</h2>
-            <p>
-              In addition to those, I had also the chance to discover and use
-              Firebase, MySql, MongoDB, React, Xamarin,Tizen
-              UML, Mogento,Shopify,Bigcommerce,
-              Github/Gitlab, Jenkins, devops,Jira and much more...
-            </p>
-          </div>
-
-          <div class="row skills-content">
-            <div class="col-lg-6" data-aos="fade-up">
-              
-
-              <div class="progress">
-			    <div class="progress">
-                <span class="skill"> ASP.Net <i class="val">90%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="90"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-                <span class="skill">C# <i class="val">90%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="90"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-<div class="progress">
-                <span class="skill">VB 6 <i class="val">80%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-              
-
-              <div class="progress">
-                <span class="skill">JavaScript <i class="val">80%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  
-			   <div class="progress">
-                <span class="skill">Delphi <i class="val">70%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="70"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  <div class="progress">
-                <span class="skill">Power Builder <i class="val">70%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="70"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			   
-              <div class="progress">
-                <span class="skill">PHP <i class="val">40%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="40"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  <div class="progress">
-                <span class="skill">MS SQL <i class="val">90%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="90"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			   <div class="progress">
-                <span class="skill">My SQL <i class="val">80%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  
-			  <div class="progress">
-                <span class="skill">MongoDB <i class="val">65%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  <div class="progress">
-                <span class="skill">PostgreSQL <i class="val">60%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="80"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-			  
-			  
-            </div>
-
-            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
-              
-
-              <div class="progress">
-                <span class="skill">Ionic <i class="val">80%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="75"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill">React-Native <i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="75"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-<div class="progress">
-                <span class="skill">Angular <i class="val">70%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="70"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
- <div class="progress">
-                <span class="skill"> NodeJS <i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="75"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-
-              <div class="progress">
-                <span class="skill"> AWS EC2 <i class="val">75%</i></span>
-                <div class="progress-bar-wrap">
-                  <div
-                    class="progress-bar"
-                    role="progressbar"
-                    aria-valuenow="75"
-                    aria-valuemin="0"
-                    aria-valuemax="100"
-                  ></div>
-                </div>
-              </div>
-            </div>
-          </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by category" data-reveal>
+          <button class="filter-btn active" data-filter="all" type="button">All Projects (16)</button>
+          <button class="filter-btn" data-filter="mobile" type="button">Mobile Apps (6)</button>
+          <button class="filter-btn" data-filter="cloud" type="button">Cloud &amp; Microservices</button>
+          <button class="filter-btn" data-filter="fullstack" type="button">Full-Stack &amp; Azure</button>
+          <button class="filter-btn" data-filter="enterprise" type="button">Enterprise &amp; Commerce</button>
+          <button class="filter-btn" data-filter="smarttv" type="button">Smart TV</button>
         </div>
-      </section>
-      <!-- End Skills Section -->
 
-      <!-- ======= Portfolio Section ======= -->
-      <section id="portfolio" class="portfolio section-bg">
-        <div class="container">
-          <div class="section-title">
-            <h2>Portfolio</h2>
-            <p>
-              Samples of some of my work and my certifications from the past few
-              years ..
-            </p>
-          </div>
+        <div class="projects-grid" id="projects-grid" data-reveal></div>
+      </div>
+    </section>
 
-          <div class="row" data-aos="fade-up">
-            <div class="col-lg-12 d-flex justify-content-center">
-              <ul id="portfolio-flters">
-                <li data-filter=".filter-project" class="filter-active">All</li>
-                <li data-filter=".filter-mobile">Mobile</li>
-                <li data-filter=".filter-web">Web/Desktop</li>
-               <!--  <li data-filter=".filter-card">Certifications</li> -->
-			    <li data-filter=".filter-tv">TV</li>
-              </ul>
-            </div>
-          </div>
+    <!-- ======= Contact & Personal Details ======= -->
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <span class="section-kicker">Connect &amp; Downloads</span>
+          <h2 class="section-title">Let’s Build Resilient Systems Together</h2>
+          <p class="section-desc">
+            Available for senior-level assignments in Software Architecture, Technology Leadership,
+            Full-Stack Engineering Management, and Cloud/DevOps Transformation.
+          </p>
+        </div>
 
-          <div
-            class="row portfolio-container"
-            data-aos="fade-up"
-            data-aos-delay="100"
-          >
-		  
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Channelsale/Channelsale.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-				
-                  <a
-                    href="assets/img/Channelsale/Channelsale-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Channelsale"
+        <div class="contact-grid">
+          <div class="glass-card" data-reveal>
+            <h3 style="font-size:1.2rem;">Direct Contact</h3>
+            <div class="contact-items">
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Email</div>
+                    <a class="contact-val" href="mailto:sangheraajit@gmail.com">sangheraajit@gmail.com</a>
+                  </div>
+                </div>
+                <button class="copy-btn" type="button" data-copy="sangheraajit@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">Mobile</div>
+                    <a class="contact-val" href="tel:+919821682603">+91 9821682603</a>
+                  </div>
+                </div>
+                <button class="copy-btn" type="button" data-copy="09821682603">Copy</button>
+              </div>
+
+              <div class="contact-item">
+                <div class="contact-item-left">
+                  <div class="contact-icon">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                  </div>
+                  <div>
+                    <div class="contact-label">LinkedIn</div>
+                    <a
+                      class="contact-val"
+                      href="https://www.linkedin.com/in/sangheraajit/"
+                      target="_blank"
+                      rel="noopener noreferrer"
                     >
-					
-					<i class="bx bx-plus"></i
-                  ></a>
-                  <a href="Channelsale-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-				 
+                      linkedin.com/in/sangheraajit
+                    </a>
+                  </div>
                 </div>
-				 
-              </div>
-			  <div class="card-footer border-0 text-center bg-white pb-4" style="display:none">
-							<ul class="list-inline mb-0 mx-auto">
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">.Net</span></li>
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">MS SQL Server</span></li>
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">MongoDB</span></li>
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">PostgreSQL</span></li>
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">Microservices</span></li>
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">Ocelot API Gateway</span></li>
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">RabitMQ service broker</span></li
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">CONSUL Service Discovery</span></li
-								
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">HTML/CSS</span></li>
-							</ul>
-					    </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/bbfd/bbfd.png"
-                  height="100px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/bbfd/bbfd.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="BBFD Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="bbfd-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
+                <a
+                  class="copy-btn"
+                  href="https://www.linkedin.com/in/sangheraajit/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Open ↗
+                </a>
               </div>
             </div>
-			
-			 <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Attendance/Attendance-main.png"
-                  height="100px"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Attendance/Attendance-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Attendance Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="Attendance-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/singhtransport/singhtransport.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/singhtransport/singhtransport.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Singhtranport"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="singhtransport-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-			  
-            </div>
-
-            <div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Groovycut/Groovycut-main.png"
-                  class="img-fluid"
-                  alt="" 
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Groovycut/Groovycut-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Groovycut"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="Groovycut-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Groovycut/BS/Groovycut-bs-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                     src="assets/img/Groovycut/BS/Groovycut-bs-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Groovycut Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="Groovycut-bs-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Khh/KHH.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/khh/KHH.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Khalsa helping hands"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="khh-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Answerit/Answerit-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Answerit/Answerit-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Answerit Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="answerit-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-			
-			<div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Gigflex/app/W&S Marshals/main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Gigflex/app/W&S Marshals/main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="W&S Marshals APP"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="WsMarshals-app-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-			
-			<div
-              class="
-                col-lg-3 col-md-6
-                portfolio-item
-                filter-project filter-mobile
-              "
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Gigflex/app/CareHudl/main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Gigflex/app/CareHudl/main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="CareHudl APP"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="CareHudl-app-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <!-- <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Huawei_Cloud.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Huawei_Cloud.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Huawei Cloud"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div> -->
-
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Gigflex/gigflex-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Gigflex/gigflex-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Gigflex Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="gigflex-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Gigflex/wsmarshal/WsMarsha-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Gigflex/wsmarshal/WsMarsha-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Gigflex WsMarshal"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="gigflex-wsmarshal-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div
-              class="col-lg-3 col-md-6 portfolio-item filter-project filter-web"
-            >
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/Gigflex/admin/admin-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/Gigflex/admin/admin-main-orig.png"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Gigflex admin Project"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="gigflex-admin-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-				
-              </div>
-            </div>
-			
-			
-
-            <!-- <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_AutoML.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_AutoML.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Auto ML"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_Microservices.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_Microservices.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Microservices"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_CNN.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_CNN.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="CNN"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_Data_Augmentation.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_Data_Augmentation.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Data Augmentation"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_Security.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_Security.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Security"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_SentimentsAnalysis.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_SentimentsAnalysis.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Sentiment Analysis"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_Security_2.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_Security_2.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Security 2"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_SVM.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_SVM.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="SVM"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_ObjectTracking.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_ObjectTracking.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Object Tracking"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_ObjectDetection.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_ObjectDetection.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Object Detection"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Coursera_NLP.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Coursera_NLP.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Natural Language Processing "
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 portfolio-item filter-card">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/portfolio/certifs/Huawei_5G.jpg"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/portfolio/certifs/Huawei_5G.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Huawei 5G"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="portfolio-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div> -->
-			<div class="col-lg-3 col-md-6 portfolio-item filter-tv">
-              <div class="portfolio-wrap">
-                <img
-                  src="assets/img/yappitv/yappitv-main.png"
-                  class="img-fluid"
-                  alt=""
-                />
-                <div class="portfolio-links">
-                  <a
-                    href="assets/img/yappitv/yappitv-main-orig.jpg"
-                    data-gall="portfolioGallery"
-                    class="venobox"
-                    title="Yappitv"
-                    ><i class="bx bx-plus"></i
-                  ></a>
-                  <a href="Yappitv-details.html" title="More Details"
-                    ><i class="bx bx-link"></i
-                  ></a>
-                </div>
-              </div>
-            </div>
-			
-			
-          </div>
-        </div>
-      </section>
-      <!-- End Portfolio Section -->
-
-      <!-- ======= Services Section ======= -->
-      <section id="services" class="services">
-        <div class="container">
-          <div class="section-title">
-            <h2>What I do</h2>
           </div>
 
-          <div class="row">
-            <div
-              class="col-lg-4 col-md-6 icon-box"
-              data-aos="fade-up"
-              data-aos-delay="100"
-            >
-              <div class="icon"><i class="icofont-chart-bar-graph"></i></div>
-              <h4 class="title"><a href="">Backend Development</a></h4>
-              <p class="description">
-                Using C# or NodeJS, Javascript I built backend
-                Services to connect and manage either relational or
-                nonRelational Databases
-              </p>
+          <div class="glass-card" data-reveal>
+            <h3 style="font-size:1.2rem;">Personal Details</h3>
+            <div class="detail-list">
+              <div class="detail-row">
+                <span class="detail-key">Full Name</span>
+                <span class="detail-val">Ajit Sanghera</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key">Date of Birth</span>
+                <span class="detail-val">5th April 1978</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key">Languages Known</span>
+                <span class="detail-val">English, Punjabi, Hindi</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key">Certification</span>
+                <span class="detail-val" style="color:var(--accent-3);">PMP Certified</span>
+              </div>
+              <div class="detail-row">
+                <span class="detail-key">Address</span>
+                <span class="detail-val" style="max-width:260px;">
+                  K/204, Rashmi Hetal II, Eden Rose, Beverly Park, Mira Road (East), Thane-401107
+                </span>
+              </div>
             </div>
-            <div
-              class="col-lg-4 col-md-6 icon-box"
-              data-aos="fade-up"
-              data-aos-delay="400"
-            >
-              <div class="icon"><i class="icofont-settings"></i></div>
-              <h4 class="title">
-                <a href="">System Modeling and Conception</a>
-              </h4>
-              <p class="description">
-                With Merise Or UML I can propose efficient data Conception and
-                system design for information Systems
-              </p>
-            </div>
-            <div class="col-lg-4 col-md-6 icon-box" data-aos="fade-up">
-              <div class="icon"><i class="icofont-computer"></i></div>
-              <h4 class="title"><a href="">Frontend Development</a></h4>
-              <p class="description">
-                Either you wanna build Mobile Apps with hybrid technologies such
-                as Flutter or react-native or native android Apps, even web or
-                desktop apps with the latest frameworks and technologies, I can
-                help you.
-              </p>
+
+            <div class="download-grid">
+              <button class="download-tile primary-tile" type="button" data-print>
+                <span class="download-tile-title">✨ Modern Generated Resume</span>
+                <span class="download-tile-sub">Print / Save as PDF (Updated 25 Yrs)</span>
+              </button>
+              <a class="download-tile" href="assets/cv/Ajit-Sanghera-One-Page-Resume.pdf" target="_blank" rel="noopener">
+                <span class="download-tile-title">📄 One-Pager Resume (PDF)</span>
+                <span class="download-tile-sub">Modern 1-page executive summary</span>
+              </a>
+              <a class="download-tile" href="assets/cv/Ajit-Sanghera-Architect-CV.pdf" target="_blank" rel="noopener">
+                <span class="download-tile-title">🏛️ Architect / Leader CV</span>
+                <span class="download-tile-sub">Modern 2-page visual CV (PDF)</span>
+              </a>
+              <a class="download-tile" href="assets/cv/Ajit-Sanghera-Detailed-Resume.pdf" target="_blank" rel="noopener">
+                <span class="download-tile-title">📑 Detailed Resume (PDF)</span>
+                <span class="download-tile-sub">Clean single-column full resume</span>
+              </a>
             </div>
           </div>
         </div>
-      </section>
-      <!-- End Services Section -->
+      </div>
+    </section>
 
-      <!-- ======= Contact Section ======= -->
-      <section id="contact" class="contact testimonials section-bg">
-        <div class="container">
-          <div class="section-title">
-            <h2>Contact</h2>
-          </div>
-
-          <div class="row" data-aos="fade-in">
-            <div class="col-lg-5 d-flex align-items-stretch">
-              <div class="info">
-                <div class="address">
-                  <i class="icofont-google-map"></i>
-                  <h4>Location:</h4>
-                  <p>Mira Road, Mumbai, Maharastra</p>
-                </div>
-
-                <div class="email">
-                  <i class="icofont-envelope"></i>
-                  <h4>Email:</h4>
-                  <p>sangheraajit@gmail.com</p>
-                </div>
-
-                <div class="phone">
-                  <i class="icofont-phone"></i>
-                  <h4>Call:</h4>
-                  <p>+91 9821682603</p>
-                </div>
-
-                <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d30128.02954118867!2d72.85902689329146!3d19.282205624460108!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7b0458cf7298b%3A0x468ed839e9df2b21!2sMira%20Road%2C%20Mira%20Bhayandar%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1642770183371!5m2!1sen!2sin"
-                  frameborder="0"
-                  style="border: 0; width: 100%; height: 290px"
-                  allowfullscreen
-                  loading="lazy"
-                ></iframe>
-              </div>
-            </div>
-
-            <div class="col-lg-7 mt-5 mt-lg-0 d-flex align-items-stretch">
-              <div class="php-email-form">
-                <div class="form-row">
-                  <div class="form-group col-md-6">
-                    <label for="name">Your Name</label>
-                    <input
-                      type="text"
-                      name="name"
-                      class="form-control"
-                      id="name"
-                      data-rule="minlen:4"
-                      data-msg="Please enter at least 4 chars"
-                    />
-                    <div class="validate"></div>
-                  </div>
-                  <div class="form-group col-md-6">
-                    <label for="name">Your Email</label>
-                    <input
-                      type="email"
-                      class="form-control"
-                      name="email"
-                      id="email"
-                      data-rule="email"
-                      data-msg="Please enter a valid email"
-                    />
-                    <div class="validate"></div>
-                  </div>
-                </div>
-                <div class="form-group">
-                  <label for="name">Subject</label>
-                  <input
-                    type="text"
-                    class="form-control"
-                    name="subject"
-                    id="subject"
-                    data-rule="minlen:4"
-                    data-msg="Please enter at least 8 chars of subject"
-                  />
-                  <div class="validate"></div>
-                </div>
-                <div class="form-group">
-                  <label for="name">Message</label>
-                  <textarea
-                    class="form-control"
-                    name="message"
-                    rows="10"
-                    data-rule="required"
-                    data-msg="Please write something for us"
-                  ></textarea>
-                  <div class="validate"></div>
-                </div>
-                <div class="mb-3">
-                  <div class="loading">Loading</div>
-                  <div class="error-message"></div>
-                  <div class="sent-message">
-                    Your message has been sent. Thank you!
-                  </div>
-                </div>
-                <div class="text-center">
-                  <button type="submit" onclick="sendMail()">
-                    Send Message
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
+    <!-- ======= Footer ======= -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© <span id="year">2026</span> Ajit Sanghera · Crafted for Senior Technology Leadership.</div>
+        <div class="footer-links">
+          <a href="https://github.com/sangheraajit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/sangheraajit/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:sangheraajit@gmail.com">Email</a>
+          <a href="#hero">Back to Top ↑</a>
         </div>
-      </section>
-      <!-- End Contact Section -->
-    </main>
-    <!-- End #main -->
+      </div>
+    </footer>
 
-    <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
+    <!-- ======= Project Detail Modal ======= -->
+    <div class="modal-backdrop" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-close">
+      <div class="modal-dialog">
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close modal">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+        <div id="modal-body"></div>
+      </div>
+    </div>
 
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/jquery/jquery.min.js"></script>
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-    <script src="assets/vendor/counterup/counterup.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/venobox/venobox.min.js"></script>
-    <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-    <script src="assets/vendor/typed.js/typed.min.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
+    <!-- ======= Toast ======= -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
-
-    <script>
-      function sendMail() {
-        window.open(
-          "mailto:sangheraajit@gmail.com?subject=" +
-            document.getElementsByName("subject")[0].value +
-            "&body=" +
-            document.getElementsByName("message")[0].value
-        );
-      }
-    </script>
+    <!-- Modern Scripts -->
+    <script src="assets/js/modern.js?v=8"></script>
   </body>
 </html>

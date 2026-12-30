@@ -1,173 +1,218 @@
 <!DOCTYPE html>
 <html lang="en">
-
-<head>
-    <meta charset="utf-8">
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-
-    <title>ChannelSale Details</title>
-    <meta content="" name="description">
-    <meta content="" name="keywords">
-
-    <!-- Favicons -->
-    <link href="assets/img/favicon.ico" rel="icon">
-      <link href="assets/img/hero-bg.png" rel="apple-touch-icon" />
-
-    <!-- Google Fonts -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YappiTV — Smart TV &amp; Social Companion App — Ajit Sanghera</title>
+    <meta
+      name="description"
+      content="YappiTV — Watch Together, React in Real Time. Social TV platform & Smart TV companion app architected by Ajit Sanghera."
+    />
+    <link href="assets/img/favicon.ico" rel="icon" />
+    <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-        href="https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Raleway:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i"
-        rel="stylesheet">
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="assets/css/modern.css?v=5" rel="stylesheet" />
+  </head>
 
-    <!-- Vendor CSS Files -->
-    <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-    <link href="assets/vendor/icofont/icofont.min.css" rel="stylesheet">
-    <link href="assets/vendor/boxicons/css/boxicons.min.css" rel="stylesheet">
-    <link href="assets/vendor/venobox/venobox.css" rel="stylesheet">
-    <link href="assets/vendor/owl.carousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <body>
+    <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
 
-    <!-- Template Main CSS File -->
-    <link href="assets/css/style.css" rel="stylesheet">
+    <!-- ======= Modern Top Navigation ======= -->
+    <header class="navbar scrolled" id="navbar">
+      <div class="container nav-inner">
+        <a href="index.html" class="brand" aria-label="Ajit Sanghera Home">
+          <span class="brand-mark">AS</span>
+          <span>
+            Ajit Sanghera
+            <span class="brand-sub">Software Architect · PMP</span>
+          </span>
+        </a>
 
-    <!-- =======================================================
-  * Template Name: iPortfolio - v1.5.1
-  * Template URL: https://bootstrapmade.com/iportfolio-bootstrap-portfolio-websites-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-</head>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#about">Profile</a></li>
+          <li><a href="index.html#architecture">Architecture</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="index.html#projects" class="active">Projects</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
 
-<body>
-
-    <!-- ======= Mobile nav toggle button ======= -->
-    <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
-
-    <!-- ======= Header ======= -->
-    <header id="header">
-        <div class="d-flex flex-column">
-
-            <div class="social-links mt-3 text-center">
-            <a href="https://github.com/sanghreaajit" class="twitter"
-              ><i class="bx bxl-github"></i
-            ></a>
-            <a href="https://www.facebook.com/sangheraajit" class="facebook"
-              ><i class="bx bxl-facebook"></i
-            ></a>
-            <a href="https://www.instagram.com/ajit.sanghera/" class="instagram"
-              ><i class="bx bxl-instagram"></i
-            ></a>
-            <a href="mailto:sangheraajit@gmail.com" class="google-plus"
-              ><i class="bx bx-envelope"></i
-            ></a>
-            <a href="https://www.linkedin.com/in/sangheraajit/" class="linkedin"
-              ><i class="bx bxl-linkedin"></i
-            ></a>
+        <div class="nav-actions">
+          <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle theme" title="Toggle theme"></button>
+          <div class="resume-menu-wrap" id="resume-menu-wrap">
+            <button class="btn btn-primary btn-sm" id="resume-menu-toggle" type="button" aria-haspopup="true">
+              Download Resume ▾
+            </button>
+            <div class="resume-dropdown" role="menu">
+              <a class="resume-option" href="index.html" role="menuitem">
+                <span class="resume-option-title">✨ Modern Resume</span>
+                <span class="resume-option-sub">Open main page &amp; Print/Save PDF</span>
+              </a>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-One-Page-Resume.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">📄 One-Pager Resume (PDF)</span>
+                <span class="resume-option-sub">Modern 1-page executive resume</span>
+              </a>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-Architect-CV.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">🏛️ Architect / Leader CV (PDF)</span>
+                <span class="resume-option-sub">Modern 2-page visual CV</span>
+              </a>
+              <a class="resume-option" href="assets/cv/Ajit-Sanghera-Detailed-Resume.pdf" target="_blank" rel="noopener" role="menuitem">
+                <span class="resume-option-title">📑 Detailed Resume (PDF)</span>
+                <span class="resume-option-sub">Clean single-column full resume</span>
+              </a>
+            </div>
           </div>
+          <button class="icon-btn mobile-toggle" id="mobile-toggle" type="button" aria-label="Open menu">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ======= Detail Hero ======= -->
+    <section class="detail-hero">
+      <div class="container">
+        <div class="breadcrumb-row">
+          <div class="breadcrumb-links">
+            <a href="index.html">Home</a>
+            <span>/</span>
+            <a href="index.html#projects">Projects</a>
+            <span>/</span>
+            <span style="color:var(--text);font-weight:600;">YappiTV</span>
+          </div>
+          <a href="index.html#projects" class="btn btn-secondary btn-sm">← Back to Projects</a>
         </div>
 
-            <nav class="nav-menu">
-                <ul>
-                    <li><a href="index.html"><i class="bx bx-home"></i> <span>Home</span></a></li>
-                    <li><a href="#about"><i class="bx bx-user"></i> <span>About</span></a></li>
-                    <li><a href="#resume"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li>
-                    <li class="active"><a href="#portfolio"><i class="bx bx-book-content"></i> Portfolio</a></li>
-                    <li><a href="#services"><i class="bx bx-server"></i> Services</a></li>
-                    <li><a href="#contact"><i class="bx bx-envelope"></i> Contact</a></li>
+        <span class="section-kicker">Smart TV · Tizen OS · Google Play Companion App</span>
+        <h1 class="section-title" style="margin-bottom:10px;">Yappi TV — Watch Together, React in Real Time</h1>
+        <p class="section-desc" style="max-width:780px;">
+          Interactive social television platform connecting mobile phones to compatible Smart TVs via QR code
+          or pairing code for live chat, instant reactions, private watch rooms, and real-time updates.
+        </p>
+      </div>
+    </section>
 
-                </ul>
-            </nav><!-- .nav-menu -->
-            <button type="button" class="mobile-nav-toggle d-xl-none"><i class="icofont-navigation-menu"></i></button>
+    <!-- ======= Gallery + Info ======= -->
+    <section class="section" style="padding-top:48px;">
+      <div class="container">
+        <div class="detail-grid">
+          <div class="gallery-shell">
+            <div class="gallery-stage">
+              <button class="gallery-nav prev" id="gallery-prev" type="button" aria-label="Previous screenshot">‹</button>
+              <img id="gallery-active-img" src="assets/img/yappitv/updated/yappitv-showcase.png" alt="YappiTV updated showcase" />
+              <button class="gallery-nav next" id="gallery-next" type="button" aria-label="Next screenshot">›</button>
+            </div>
+            <div class="gallery-thumbs">
+              <button class="gallery-thumb active" type="button" data-src="assets/img/yappitv/updated/yappitv-showcase.png" aria-label="Showcase banner">
+                <img src="assets/img/yappitv/updated/yappitv-showcase.png" alt="Showcase" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-src="assets/img/yappitv/updated/yappitv-play-3.png" aria-label="Make TV Interactive">
+                <img src="assets/img/yappitv/updated/yappitv-play-3.png" alt="Make TV Interactive" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-src="assets/img/yappitv/updated/yappitv-play-5.png" aria-label="Everything Happens Live">
+                <img src="assets/img/yappitv/updated/yappitv-play-5.png" alt="Everything Happens Live" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-src="assets/img/yappitv/updated/yappitv-play-7.png" aria-label="Get Started in Seconds">
+                <img src="assets/img/yappitv/updated/yappitv-play-7.png" alt="Get Started" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-src="assets/img/yappitv/updated/yappitv-play-9.png" aria-label="Connect to Your TV">
+                <img src="assets/img/yappitv/updated/yappitv-play-9.png" alt="Connect to TV" loading="lazy" />
+              </button>
+              <button class="gallery-thumb" type="button" data-src="assets/img/yappitv/updated/yappitv-play-0.png" aria-label="Yappi App Icon">
+                <img src="assets/img/yappitv/updated/yappitv-play-0.png" alt="App Icon" loading="lazy" />
+              </button>
+            </div>
+          </div>
 
+          <aside class="detail-sidebar">
+            <div class="glass-card">
+              <h3 style="font-size:1.12rem;margin-bottom:14px;">Project Information</h3>
+              <div class="detail-list">
+                <div class="detail-row">
+                  <span class="detail-key">Category</span>
+                  <span class="detail-val">Smart TV &amp; Social Companion</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-key">Client</span>
+                  <span class="detail-val">YappiTV</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-key">Platforms</span>
+                  <span class="detail-val" style="color:var(--accent);">Tizen OS · Android (Play Store)</span>
+                </div>
+                <div class="detail-row">
+                  <span class="detail-key">Pricing Model</span>
+                  <span class="detail-val" style="color:var(--accent-3);">Free (No Subscription)</span>
+                </div>
+              </div>
+
+              <div style="margin-top:20px;">
+                <div class="modal-meta-label" style="margin-bottom:10px;">Technologies Used</div>
+                <div class="chip-group">
+                  <span class="skill-chip">.NET Core</span>
+                  <span class="skill-chip">Tizen OS</span>
+                  <span class="skill-chip">Android App</span>
+                  <span class="skill-chip">JavaScript</span>
+                  <span class="skill-chip">jQuery</span>
+                  <span class="skill-chip">QR Pairing</span>
+                  <span class="skill-chip">Real-Time Chat</span>
+                </div>
+              </div>
+
+              <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:22px;">
+                <a href="https://yappitv.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Visit yappitv.com ↗</a>
+                <a href="https://play.google.com/store/apps/details?id=com.yappitv.and&amp;hl=en" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Google Play ↗</a>
+              </div>
+            </div>
+          </aside>
         </div>
-    </header><!-- End Header -->
 
-    <main id="main">
+        <div class="glass-card" style="margin-top:28px;">
+          <h2 style="font-size:1.4rem;margin-bottom:14px;">Platform Overview</h2>
+          <div class="detail-prose">
+            <p>
+              Yappi TV connects mobile phones directly with compatible Smart TVs (such as Samsung Tizen OS TVs),
+              turning live television, sports, and shows into an interactive, shared social experience.
+            </p>
+            <p>
+              Users can pair their device in seconds via QR code or connection code, join private watch rooms with
+              friends and family, chat in real time, send instant reactions, and receive live scores, stats, and
+              highlights straight on their phone—all free without requiring a subscription.
+            </p>
+          </div>
+          <h3 style="font-size:1.08rem;margin-top:22px;margin-bottom:6px;">Key Highlights</h3>
+          <ul class="summary-list">
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Phone-to-TV Pairing:</strong> Instant linking via QR code or numeric pairing code.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Private Watch Rooms:</strong> Watch live games and shows together with friends &amp; family remotely.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Real-Time Chat &amp; Reactions:</strong> Fast mobile typing companion with emoji reactions synced to TV.</span></li>
+            <li><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"></polyline></svg><span><strong>Live Updates &amp; Highlights:</strong> Instant scores, stats, highlights, and updates delivered to your phone.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        <!-- ======= Breadcrumbs ======= -->
-        <section id="breadcrumbs" class="breadcrumbs">
-            <div class="container">
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>© <span id="year">2026</span> Ajit Sanghera · Crafted for Senior Technology Leadership.</div>
+        <div class="footer-links">
+          <a href="index.html">Portfolio Home</a>
+          <a href="https://github.com/sangheraajit" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://www.linkedin.com/in/sangheraajit/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a href="mailto:sangheraajit@gmail.com">Email</a>
+        </div>
+      </div>
+    </footer>
 
-                <div class="d-flex justify-content-between align-items-center">
-                    <h2>Attendance Details</h2>
-                    <ol>
-                        <li><a href="index.html">Home</a></li>
-                        <li>Attendance Details</li>
-                    </ol>
-                </div>
-
-            </div>
-        </section><!-- End Breadcrumbs -->
-
-        <!-- ======= Portfolio Details Section ======= -->
-        <section id="portfolio-details" class="portfolio-details">
-            <div class="container">
-
-                <div class="portfolio-details-container">
-
-                    <div class="owl-carousel portfolio-details-carousel">
-                        <img src="assets/img/yappitv/yappitv-main-orig.png" class="img-fluid" alt="">
-                        <img src="assets/img/yappitv/yappitv1.png" class="img-fluid" alt="">
-                        <img src="assets/img/yappitv/yappitv2.png" class="img-fluid" alt="">
-                        <img src="assets/img/yappitv/yappitv3.png" class="img-fluid" alt="">
-                        <img src="assets/img/yappitv/yappitv4.png" class="img-fluid" alt="">
-						<img src="assets/img/yappitv/yappitv5.png" class="img-fluid" alt="">
-						<img src="assets/img/yappitv/yappitv6.png" class="img-fluid" alt="">
-						<img src="assets/img/yappitv/yappitv7.png" class="img-fluid" alt="">
-                    </div>
-
-                    <div class="portfolio-info">
-                        <h3>Project information</h3>
-                        <ul>
-                            <li><strong>Category</strong>: Web Application</li>
-                            <li><strong>Client</strong>: Yappi TV</li>
-                            <li><strong>Project date</strong>: 01 April, 2004</li>
-                            <li><strong>Technologies</strong>:							
-                            </li>
-							<div class="card-footer border-0 text-center bg-white pb-4">
-							<ul class="list-inline mb-0 mx-auto">
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">.Net</span></li>
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">MS SQL Server</span></li>	
-								<li class="list-inline-item"><span class="badge bg-secondary badge-pill">Jquery</span></li>											
-						        <li class="list-inline-item"><span class="badge bg-secondary badge-pill">HTML/CSS/Javascript</span></li>
-							</ul>
-					    </div>
-                            <li><strong>Project URL</strong>: <a href="#">https://yappitv.com/</a></li>
-                        </ul>
-                    </div>
-
-                </div>
-
-                <div class="portfolio-description">
-                    <h2>TV App</h2>
-                    <p>
-                        This application is created for Tizen os.This allow user to chat while watching tv.
-. </p>
-                </div>
-
-            </div>
-        </section><!-- End Portfolio Details Section -->
-
-    </main><!-- End #main -->
-
-
-    <a href="#" class="back-to-top"><i class="icofont-simple-up"></i></a>
-
-    <!-- Vendor JS Files -->
-    <script src="assets/vendor/jquery/jquery.min.js"></script>
-    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="assets/vendor/jquery.easing/jquery.easing.min.js"></script>
-    <script src="assets/vendor/php-email-form/validate.js"></script>
-    <script src="assets/vendor/waypoints/jquery.waypoints.min.js"></script>
-    <script src="assets/vendor/counterup/counterup.min.js"></script>
-    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-    <script src="assets/vendor/venobox/venobox.min.js"></script>
-    <script src="assets/vendor/owl.carousel/owl.carousel.min.js"></script>
-    <script src="assets/vendor/typed.js/typed.min.js"></script>
-    <script src="assets/vendor/aos/aos.js"></script>
-
-    <!-- Template Main JS File -->
-    <script src="assets/js/main.js"></script>
-
-</body>
-
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="assets/js/modern.js?v=6"></script>
+  </body>
 </html>
